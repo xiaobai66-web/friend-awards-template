@@ -1,4 +1,4 @@
-"""python -X utf8 -B 开拍-v02.py 年度鸽王 v02  或  python -X utf8 -B 开拍-v02.py 全部 v02"""
+"""内部渲染入口。普通使用者无需直接运行此文件。"""
 import sys, subprocess,re, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
