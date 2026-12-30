@@ -2,6 +2,8 @@
 
 这是一套可以替换头像、昵称、口头禅和聊天文字的竖屏颁奖视频母版。六套 v02 已在本机锁定，完整复刻步骤见 [GitHub版复刻说明.md](GitHub版复刻说明.md)。
 
+公开仓库地址是 [xiaobai66-web/friend-awards-template](https://github.com/xiaobai66-web/friend-awards-template)。
+
 ## 给观众和 Agent 的用法
 
 把这个仓库链接发给你的 Agent，再附上照片、声音和文字要求。Agent 先阅读本 README，再从六个现有奖项里选择对应母版，替换订单内容并生成视频。

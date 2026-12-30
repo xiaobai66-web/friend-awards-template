@@ -6,7 +6,7 @@
 
 一句提示词不能凭空生成这套作品。真正能复刻的最小单位是源码、共用素材、六个奖项的订单模板和本机工具环境。最稳的交付方式是 GitHub 仓库加这份 README，再附一段给 AI 或协作者的执行提示词。
 
-当前项目已经有可复刻的程序和母版，但还没有上传 GitHub。下面的命令是发布前的标准流程，运行不会自动上传。
+当前项目已经发布在 [xiaobai66-web/friend-awards-template](https://github.com/xiaobai66-web/friend-awards-template)。下面的命令用于克隆后复刻，也适合 Agent 阅读。
 
 ## 仓库里要放什么
 
