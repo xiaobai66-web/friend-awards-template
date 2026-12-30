@@ -1,9 +1,5 @@
 # 损友颁奖视频 DIY 模板
 
-仓库地址
-
-https://github.com/xiaobai66-web/friend-awards-template
-
 把这个链接发给你的 Agent，再附上照片、配音和文字要求。Agent 阅读本项目后，按现有母版帮你制作对应奖项的视频。
 
 ## 可以自己替换的内容
@@ -27,7 +23,6 @@ https://github.com/xiaobai66-web/friend-awards-template
 ## 评论区直接复制
 
 ```text
-GitHub链接：https://github.com/xiaobai66-web/friend-awards-template
 请阅读这个项目，并按现有母版帮我做一个视频。
 奖项：<奖项名称>
 获奖人昵称：<昵称>
@@ -42,8 +37,9 @@ GitHub链接：https://github.com/xiaobai66-web/friend-awards-template
 更短的写法
 
 ```text
-https://github.com/xiaobai66-web/friend-awards-template
 请按年度鸽王母版帮我做一个视频。照片是附件，获奖人叫阿梨，口头禅是“马上到”，配音用我的声音。
 ```
 
 照片建议使用清晰的透明底 PNG。配音可以提供常见音频格式，交给 Agent 处理即可。
+
+
