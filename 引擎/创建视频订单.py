@@ -2,7 +2,7 @@
 import json,sys,re,os
 from pathlib import Path
 from PIL import Image,ImageOps
-base=Path(__file__).resolve().parent
+base=Path(__file__).resolve().parent.parent
 labels=['左眼','右眼','唇中']
 def pick(im):
     import tkinter as tk
@@ -45,5 +45,5 @@ def create(template,tag,avatar,nick,quote,points=None):
     dest.mkdir(parents=True,exist_ok=False)
     (dest/'订单.json').write_text(json.dumps(order,ensure_ascii=False,indent=2),encoding='utf8')
     print('请核对聊天短句和专属道具文字：',dest/'订单.json')
-    print(f'python -X utf8 -B 开拍-v02.py 接单/{tag}/订单.json {tag}_v01')
+    print(f'python -X utf8 -B 一键生成颁奖视频.ps1 -奖项 {template} -订单号 {tag} -头像 <头像路径> -昵称 {nick} -感言 {quote}')
 if __name__=='__main__':create(*sys.argv[1:])

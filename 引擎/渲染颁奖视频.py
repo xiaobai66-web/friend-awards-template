@@ -2,7 +2,7 @@
 import sys, subprocess,re, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-base=Path(__file__).resolve().parent
+base=Path(__file__).resolve().parent.parent
 names=["年度鸽王","年度恋爱脑","年度酒桌战神","年度熬夜王","年度赖床王","年度摸鱼大师"]
 def shoot(item):
     f=(base/item/'订单-v02.json') if item in names else Path(item).resolve(strict=True)
